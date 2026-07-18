@@ -1,0 +1,30 @@
+# =============================================================================
+# requirements.txt — Healthcare No-Show Prediction Project
+# =============================================================================
+# Install all dependencies with:  pip install -r requirements.txt
+#
+# Version pins use >= to ensure compatibility while allowing minor updates.
+# For fully reproducible builds, replace >= with == after initial install.
+# =============================================================================
+
+# ---------------------------------------------------------------------------
+# Data Manipulation
+# ---------------------------------------------------------------------------
+pandas>=2.0.0          # DataFrames, CSV loading, data wrangling
+numpy>=1.24.0          # Numerical operations, array handling
+
+# ---------------------------------------------------------------------------
+# Machine Learning
+# ---------------------------------------------------------------------------
+scikit-learn>=1.3.0    # Models, train/test split, metrics, preprocessing
+
+# ---------------------------------------------------------------------------
+# Visualization
+# ---------------------------------------------------------------------------
+matplotlib>=3.7.0      # Core plotting library
+seaborn>=0.12.0        # Statistical visualizations built on matplotlib
+
+# ---------------------------------------------------------------------------
+# Utilities
+# ---------------------------------------------------------------------------
+joblib>=1.3.0          # Model serialization (also bundled with scikit-learn)

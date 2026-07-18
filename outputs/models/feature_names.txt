@@ -1,0 +1,11 @@
+gender
+age
+neighbourhood
+scholarship
+hypertension
+diabetes
+alcoholism
+handicap
+sms_received
+appointment_lead_time
+day_of_week
